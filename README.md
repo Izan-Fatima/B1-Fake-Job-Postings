@@ -9,6 +9,7 @@ This project focuses on detecting fraudulent job postings using machine learning
 - **Input Features:** 17
 - **Target Variable:** `fraudulent`
 - **Class Distribution:** 17,014 genuine postings and 866 fraudulent postings.
+- - **Dataset Link:** [Download from Kaggle](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction)
 
 ## Methodology
 - Exploratory Data Analysis (EDA)
